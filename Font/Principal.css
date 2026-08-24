@@ -1,0 +1,48 @@
+input[type="submit"] {
+    background-color: #009C4B;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+    margin-top: 10px;
+}
+input[type="submit"]:hover {
+    background-color: #175C38;
+    }
+.table h3{
+    background-color: #175C38;
+    color: white;
+}
+.img {
+    border-radius: 8px;
+    box-shadow: 0 4px 8px #1A3326;
+    margin: 15px 0;
+}
+.por{
+    color: #07008A;
+}
+.promocao{
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    width: 220px;
+    background-color: white;
+    border: 3px solid #009C4B;
+    border-radius: 10px;
+    padding: 15px;
+    text-align: center;
+    box-shadow: 0 4px 10px;
+    transition: 0.3s;
+}
+.promocao:hover{
+    transform: scale(1.05);
+    box-shadow: 8px 20px;
+    border-color: #07008A;
+}
+body{
+    margin-bottom: 330px;
+}

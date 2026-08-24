@@ -1,0 +1,65 @@
+table[border="5"] {
+    background-color: white;
+    border-collapse: collapse; 
+    border: hidden; 
+    border-top: 5px solid #175C38; 
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1); 
+    width: 380px; 
+}
+table[border="5"] th {
+    padding: 40px 30px;
+    font-weight: normal; 
+    text-align: left; 
+}
+label {
+    font-weight: bold;
+    color: #1A3326; 
+    font-size: 15px;
+}
+input[type="text"],
+input[type="password"] {
+    width: 100%; 
+    padding: 12px;
+    margin-top: 8px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box; 
+    font-family: inherit;
+    font-size: 15px;
+}
+input[type="text"]:focus,
+input[type="password"]:focus {
+    border-color: #175C38;
+    outline: none;
+}
+a {
+    color: #07008A; 
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+a:hover {
+    color: #009C4B; 
+    text-decoration: underline;
+}
+
+input[type="submit"] {
+    width: 100%;
+    background-color: #009C4B; 
+    color: white;
+    border: none;
+    padding: 15px;
+    font-size: 18px;
+    font-weight: bold;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+    box-shadow: 0 4px 6px #1A3326;
+}
+
+input[type="submit"]:hover {
+    background-color: #175C38; 
+}
